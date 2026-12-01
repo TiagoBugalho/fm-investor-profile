@@ -1,0 +1,45 @@
+{
+  "synthetic": false,
+  "note": "Results exported from the notebook (section F.4).",
+  "generated_at": "2026-12-01 09:15",
+  "backtest_start": "2011-01-01",
+  "test_start": "2019-01-01",
+  "last_return_month": "2026-10-01",
+  "allocation_month": "2026-11-01",
+  "satellite_stocks": [
+    "COHU",
+    "CRSR",
+    "FIVN",
+    "MXL",
+    "NEO",
+    "NSIT",
+    "OGN",
+    "PENG",
+    "SDGR",
+    "TENB"
+  ],
+  "satellite_size": {
+    "conservative": 0.05,
+    "moderate": 0.1,
+    "aggressive": 0.2
+  },
+  "benchmark_weights": {
+    "conservative": [
+      0.3,
+      0.7
+    ],
+    "moderate": [
+      0.6,
+      0.4
+    ],
+    "aggressive": [
+      0.8,
+      0.2
+    ]
+  },
+  "leverage_cap": {
+    "conservative": 1.0,
+    "moderate": 1.2,
+    "aggressive": 1.5
+  }
+}

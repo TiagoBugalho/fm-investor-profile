@@ -1,0 +1,5 @@
+# Tested with Streamlit 1.32, 1.40 and 1.67 (the app adapts to the installed version)
+streamlit>=1.32
+pandas>=1.5
+numpy>=1.24
+plotly>=5.18
