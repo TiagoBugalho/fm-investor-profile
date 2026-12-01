@@ -1,6 +1,6 @@
 # Investor profile: core + satellite strategy (Financial Modeling, Nova SBE)
 
-**▶ App:** `https://fm-investor-profile-di.streamlit.app/` (Streamlit Community Cloud)
+**▶ App:** https://fm-investor-profile-di.streamlit.app/ (Streamlit Community Cloud)
 **📓 Backtest notebook:** [`Projeto_FM_notebook.ipynb`](Projeto_FM_notebook.ipynb)
 
 Open-source Streamlit app that accompanies our Financial Modeling project. The user answers a 10-question
